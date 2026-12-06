@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 56" width="900" height="56" role="img" aria-label="T1000 WORLD cloud divider">
+  <defs>
+    <linearGradient id="cloudLineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A7D8F5" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#A7D8F5" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#F6B59B" stop-opacity="0.9"/>
+      <stop offset="78%" stop-color="#1E4DD8" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#FCEB9D" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="miniCloudGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FAF3E3"/>
+      <stop offset="100%" stop-color="#FCEB9D"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Gentle horizon arc -->
+  <path d="M 30 30 Q 225 18 450 30 T 870 30" fill="none" stroke="url(#cloudLineGrad)" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="6 8"/>
+
+  <!-- Left little sparkle -->
+  <path d="M 190 24 L 193 17 L 196 24 L 203 27 L 196 30 L 193 37 L 190 30 L 183 27 Z" fill="#FCEB9D" stroke="#1E4DD8" stroke-width="1.3" stroke-linejoin="round"/>
+
+  <!-- Center surreal cloudlet -->
+  <g transform="translate(402, 8)">
+    <path d="M 18 32 C 8 32 3 25 6 18 C 8 11 16 9 23 12 C 27 4 40 2 49 8 C 56 4 68 6 72 15 C 80 15 86 21 85 28 C 84 34 78 37 71 37 L 20 37 C 14 37 11 35 18 32 Z"
+          fill="url(#miniCloudGrad)" stroke="#1E4DD8" stroke-width="1.8" stroke-linejoin="round"/>
+    <circle cx="34" cy="24" r="3" fill="#F6B59B"/>
+    <circle cx="48" cy="22" r="4" fill="#A7D8F5" stroke="#1E4DD8" stroke-width="1.2"/>
+    <circle cx="62" cy="25" r="2.6" fill="#F6B59B"/>
+  </g>
+
+  <!-- Right little star & dot -->
+  <path d="M 705 23 L 708 17 L 711 23 L 717 26 L 711 29 L 708 35 L 705 29 L 699 26 Z" fill="#F6B59B" stroke="#1E4DD8" stroke-width="1.3" stroke-linejoin="round"/>
+  <circle cx="255" cy="24" r="3" fill="#A7D8F5" stroke="#1E4DD8" stroke-width="1.2"/>
+  <circle cx="645" cy="26" r="3" fill="#FCEB9D" stroke="#1E4DD8" stroke-width="1.2"/>
+</svg>
