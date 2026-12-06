@@ -58,6 +58,7 @@
   <img src="https://img.shields.io/badge/Spring_Boot-315B91?style=for-the-badge&logo=springboot&logoColor=white" />
   <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
   <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
 </p>
 
 ### Mobile & Desenvolvimento
