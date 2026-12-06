@@ -51,33 +51,33 @@
 
 <p>Ferramentas e tecnologias que utilizo nos estudos e projetos:</p>
 
-<table>
-  <tr>
-    <td width="62%" valign="middle">
-      <h3>Back-end & APIs</h3>
-      <img src="https://img.shields.io/badge/Java-17365D?style=for-the-badge&logo=openjdk&logoColor=white" />
-      <img src="https://img.shields.io/badge/Spring_Boot-315B91?style=for-the-badge&logo=springboot&logoColor=white" />
-      <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
-      <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+### Back-end & APIs
 
-      <h3>Mobile & Desenvolvimento</h3>
-      <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
-      <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
+<p>
+  <img src="https://img.shields.io/badge/Java-17365D?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Spring_Boot-315B91?style=for-the-badge&logo=springboot&logoColor=white" />
+  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+</p>
 
-      <h3>Bancos de Dados & Ferramentas</h3>
-      <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
-      <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-      <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-    </td>
-    <td width="38%" align="center" valign="middle">
-      <img src="./assets/tech-observatory.png" alt="Observatório tecnológico T1000" width="280" />
-    </td>
-  </tr>
-</table>
+### Mobile & Desenvolvimento
+
+<p>
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
+</p>
+
+### Bancos de Dados & Ferramentas
+
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</p>
 
 <div align="center">
-  <img src="./assets/cloud-divider.svg" width="85%" alt="Divisor T1000 World" />
+  <img src="./assets/tech-observatory.png" alt="Observatório tecnológico T1000" width="280" />
 </div>
 
 ## Projetos em Destaque
